@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Меню лаборатории</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f6f8;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    width: 70px;
+}
+
+.buttons {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+.menu {
+    display: none;
+    padding: 20px;
+}
+
+.active {
+    display: block;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 10px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+</style>
+
+<script>
+function showDay(dayId) {
+    let menus = document.querySelectorAll(".menu");
+    menus.forEach(m => m.classList.remove("active"));
+
+    document.getElementById(dayId).classList.add("active");
+}
+</script>
+
+</head>
+<body>
+
+<header>
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="logo">
+    <h1>Название колледжа</h1>
+    <h2>Лаборатория общественного питания</h2>
+</header>
+
+<div class="buttons">
+    <button onclick="showDay('mon')">Понедельник</button>
+    <button onclick="showDay('tue')">Вторник</button>
+    <button onclick="showDay('wed')">Среда</button>
+    <button onclick="showDay('thu')">Четверг</button>
+    <button onclick="showDay('fri')">Пятница</button>
+</div>
+
+<!-- ПОНЕДЕЛЬНИК -->
+<div id="mon" class="menu active">
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?meatballs">
+<h3>Тефтели с пюре</h3>
+<p>Сочные тефтели с нежным картофельным пюре</p>
+<span class="price">600 тг</span>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?borsch">
+<h3>Борщ с курицей</h3>
+<p>Сытный борщ с овощами и курицей</p>
+<span class="price">200 тг</span>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?salad">
+<h3>Салат Оливье</h3>
+<p>Классический салат с майонезом</p>
+<span class="price">250 тг</span>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?pizza">
+<h3>Мини пицца</h3>
+<p>Тонкое тесто и сыр</p>
+<span class="price">350 тг</span>
+</div>
+
+</div>
+
+<!-- ВТОРНИК -->
+<div id="tue" class="menu">
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?soup">
+<h3>Борщ с курицей</h3>
+<span class="price">200 тг</span>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?crab-salad">
+<h3>Крабовый салат</h3>
+<span class="price">250 тг</span>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?sausage-roll">
+<h3>Сосиска в тесте</h3>
+<span class="price">250 тг</span>
+</div>
+
+</div>
+
+<!-- СРЕДА -->
+<div id="wed" class="menu">
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?meatballs">
+<h3>Тефтели с пюре</h3>
+<span class="price">600 тг</span>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?salad">
+<h3>Оливье</h3>
+<span class="price">250 тг</span>
+</div>
+
+</div>
+
+<!-- ЧЕТВЕРГ -->
+<div id="thu" class="menu">
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?borsch">
+<h3>Борщ</h3>
+<span class="price">200 тг</span>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?salad">
+<h3>Крабовый салат</h3>
+<span class="price">250 тг</span>
+</div>
+
+</div>
+
+<!-- ПЯТНИЦА -->
+<div id="fri" class="menu">
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?meatballs">
+<h3>Тефтели</h3>
+<span class="price">600 тг</span>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x150/?pie">
+<h3>Пирожки</h3>
+<span class="price">300 тг</span>
+</div>
+
+</div>
+
+</body>
+</html>
